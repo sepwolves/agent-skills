@@ -1,0 +1,44 @@
+{
+  "modes": {
+    "mode_1_letters_macro": {
+      "name": "战地私密通信·微距信件体",
+      "tagline": "偷窥历史私密日记与原件手迹，打造身临其境的私密感",
+      "visual_anchors": ["泛黄羊皮纸/信笺", "微距平移", "墨迹渗染动效", "火漆印章拆封", "烛火战刀静物桌"],
+      "sfx_stack": ["paper_slide", "quill_scratching", "wax_seal_crack", "candle_flicker_wind"],
+      "composition": "居中微距主视角，背景木质行军桌景深虚化",
+      "best_for": ["帝王名将情书", "狱中绝命书", "外交绝密电报", "名人私密日记"]
+    },
+    "mode_2_dual_split": {
+      "name": "冰与火之歌·双重视角分屏蒙太奇",
+      "tagline": "上下或左右动态分屏，同频制造极端情感与阶级反差",
+      "visual_anchors": ["上下5:5或6:4动态分割", "金色分割发光线", "时空同屏反差", "镜头呼应剪辑"],
+      "sfx_stack": ["riser_cine", "transition_snap", "battle_ambience", "salon_champagne_clink"],
+      "composition": "上半屏1080x960 战场/苦难/紧迫，下半屏1080x960 宫廷/奢华/从容",
+      "best_for": ["前线与后方对比", "相爱相杀双人线", "阶级反差与命运转折", "历史同一时刻的双向抉择"]
+    },
+    "mode_3_historical_receipt": {
+      "name": "历史显微镜·硬核吃瓜账单体",
+      "tagline": "用现代人最敏感的算账与财报，解构历史人物的挥霍与资产",
+      "visual_anchors": ["热敏纸长条收据/羊皮纸账单", "逐行打印机动效", "现代物价折算卡", "红色已核销印章"],
+      "sfx_stack": ["typewriter_digital", "typewriter_return_bell", "cash_register_ding", "paper_crumple"],
+      "composition": "画面右侧或居中滚动长条账本，左侧悬浮人物满不在乎的名画神态",
+      "best_for": ["皇后/贵族奢靡消费", "战争军费巨额赤字", "抄家清单硬核盘点", "朝代财政大崩溃"]
+    },
+    "mode_4_parallax_dossier": {
+      "name": "2.5D深度视差·绝密档案探案体",
+      "tagline": "解密国家档案馆一手物证，打造悬疑探案大片质感",
+      "visual_anchors": ["多层悬浮视差", "档案袋绳扣解开", "红笔批注圈选", "半透明毛玻璃物证牌", "时间线进度仪表盘"],
+      "sfx_stack": ["projector_click", "whoosh_cinematic", "tape_recorder_click", "deep_bass_impact"],
+      "composition": "底图红木桌面，中层档案盒与泛黄油画，顶层悬浮高光字与荧光划线",
+      "best_for": ["历史未解公案", "宫廷惊天政变", "间谍刺杀物证", "文物考古溯源"]
+    },
+    "mode_5_first_person_direct": {
+      "name": "破壁对谈·AI第一人称直白自述体",
+      "tagline": "打破第四面墙，让历史人物穿透屏幕直视观众内心",
+      "visual_anchors": ["全屏高清AI微动肖像", "眼神直视对焦", "呼吸感微表情", "电影级冷暖情绪布光"],
+      "sfx_stack": ["heartbeat_subtle", "low_drone_ambience", "intimate_breath", "reverb_piano"],
+      "composition": "单人全屏特写/中景，取消一切繁杂UI，极致沉浸于人物情绪与面部微动",
+      "best_for": ["悲剧人物内心辩白", "大女主自我清醒宣言", "帝王末路临终遗言", "改写命运的独白时刻"]
+    }
+  }
+}
